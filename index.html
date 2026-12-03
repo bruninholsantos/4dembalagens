@@ -2,6 +2,8 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light only">
+<meta name="theme-color" content="#ffffff">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>4D Embalagens</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,12 +16,12 @@
    COLOUR branco puro, azul 4D #1d4fa8, laranja 4D #f39200, kraft #c8955a; noite #091224
    TYPE   Archivo expandido 850 nos títulos + Archivo 400 no texto
    LAYOUT hero: título largo à esquerda, palco 3D sobre a faca à direita; celular: título, caixa, botões */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
 --bg:light-dark(#ffffff,#091224);--ink:light-dark(#0d1a33,#eaf0fa);--mute:light-dark(#4a5873,#a7b4cc);
 --blue:light-dark(#1d4fa8,#6f9bff);--blued:light-dark(#123a80,#2f5fc4);--org:#f39200;--orgd:light-dark(#c46f00,#ffb347);
 --kraft:#c8955a;--kraftl:light-dark(#f6ecdf,#1a2236);--line:light-dark(#dde4f0,#22304d);--panel:light-dark(#f4f7fc,#0f1b32);
 --deep:light-dark(#0f2a5c,#050b17)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif;overflow-x:clip}
